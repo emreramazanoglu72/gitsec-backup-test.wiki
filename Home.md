@@ -1,1 +1,6 @@
-Welcome to the gitsec-backup-test wiki!
+# gitsec-backup-test wiki
+
+Test wiki for GitSec backup and restore.
+
+- [[Architecture]]
+- [[Release notes]]
